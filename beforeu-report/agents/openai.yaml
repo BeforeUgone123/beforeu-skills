@@ -1,0 +1,7 @@
+interface:
+  display_name: "BeforeU-report"
+  short_description: "课程作业、小报告与实验报告助手"
+  default_prompt: "使用 $beforeu-report 帮我完成课程作业、小报告或实验报告，并做提交前检查。"
+
+policy:
+  allow_implicit_invocation: true

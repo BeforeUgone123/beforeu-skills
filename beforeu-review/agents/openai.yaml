@@ -1,0 +1,4 @@
+interface:
+  display_name: "BeforeU Review"
+  short_description: "Interactive high-score exam review tutor"
+  default_prompt: "Use $beforeu-review to guide me through this course chapter with recall questions and corrections."

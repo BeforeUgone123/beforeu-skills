@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.log
+*.tmp
+.venv/
+env/
+venv/
+_support/
+~$*
+开卷考输出-*/
