@@ -1,7 +1,7 @@
 <h1 align="center">BeforeU-open</h1>
 
 <p align="center">
-  <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-111111.svg">
+  <img alt="License: MITNC-1.0" src="https://img.shields.io/badge/license-MITNC--1.0-red.svg">
   <img alt="Python" src="https://img.shields.io/badge/python-3.10%2B-3776AB.svg">
   <img alt="Agent Skill" src="https://img.shields.io/badge/Agent-Skill-0B5FFF.svg">
 </p>
@@ -333,4 +333,4 @@ pytest -p no:cacheprovider
 
 ## 许可证
 
-MIT
+MITNC-1.0（MIT + NO CLAUDE）

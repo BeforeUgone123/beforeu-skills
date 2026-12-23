@@ -26,4 +26,4 @@ cp -r beforeu-open ~/.codex/skills/
 
 ## License
 
-MIT（各 skill 目录内附 LICENSE）。
+MITNC-1.0（MIT + NO CLAUDE）（各 skill 目录内附 LICENSE）。

@@ -1,7 +1,7 @@
 <h1 align="center">BeforeU-report</h1>
 
 <p align="center">
-  <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-111111.svg">
+  <img alt="License: MITNC-1.0" src="https://img.shields.io/badge/license-MITNC--1.0-red.svg">
   <img alt="Agent Skill" src="https://img.shields.io/badge/Agent-Skill-4B5563.svg">
 </p>
 
@@ -250,4 +250,4 @@ python3 <skill-creator>/scripts/quick_validate.py /path/to/beforeu-report
 
 ## 许可证
 
-MIT
+MITNC-1.0（MIT + NO CLAUDE）
